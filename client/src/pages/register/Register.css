@@ -1,0 +1,41 @@
+.RegisterForm {
+    text-align: center;
+}
+
+form{
+   width: 30%;
+   margin: 0 auto;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 1rem;
+
+   & .form-group{
+    width: 100%;
+  display: flex;
+  text-align: start;
+  gap: 0.5rem;
+  flex-direction: column;
+   
+
+    & label{
+        font-weight: bold;
+    }
+
+    
+     & input{
+        width: 99%;
+        height: 1rem;
+        padding: 0.5rem;
+     }
+   }
+
+   & button{
+    width: 50%;
+    margin: 0 auto;
+
+    padding: 0.5rem;
+   }
+ 
+}

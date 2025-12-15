@@ -1,0 +1,25 @@
+npm init -y
+npm install express sequelize mysql2
+npm install --save-dev sequelize-cli
+npx sequelize-cli init
+npx sequelize-cli model:generate --name users --attributes name:string,
+npx sequelize-cli db:migrate
+npm i dotenv
+npx sequelize-cli seed:generate --name employee-seed
+
+for password hash
+npm i bcrypt
+
+for image
+npm i multer
+
+npx sequelize-cli seed:generate --name employee-seed   
+
+
+
+when refresh token is expired middleware status show 403 , then login page.
+
+
+
+// cors
+cross origina
